@@ -180,8 +180,8 @@ Ensure the Flask app prints “Running on `http://127.0.0.1:5000/` before the ne
 If it binds a different port, change `scripts/catalog_selectors.py` and the Playwright base‑URL.
 
 ❓ How do I add unit tests for the fuzzy scorer?
-`Import _extract_attr, registry_class, etc., with from tests.smart_locator import ….`
-`Use pytest parametrisation: (orig, cand, expected_score)`.
+Import `_extract_attr`, `registry_class`, etc. with `from tests.smart_locator import …`.
+Use pytest parametrisation: `(orig, cand, expected_score)`.
 
 *_Thanks for checking out what AI‑powered QA can look like without proprietary black boxes!_* [narekp](https://www.linkedin.com/in/narek-petrosyan/)
 --------------
