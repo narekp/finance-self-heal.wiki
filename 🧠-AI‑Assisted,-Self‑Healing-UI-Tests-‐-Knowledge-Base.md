@@ -1,7 +1,7 @@
 # 🧠 AI‑Assisted, Self‑Healing UI Tests – Knowledge Base
 
 This page is the long‑form companion to this project/repo.  
-The README page is the *"elevator pitch"*, and you can think of this page as the *technical deep‑dive* that answers: **“How does it actually work—and how can I bend it to my case?”**
+The README page is the *"elevator pitch"*, and you can think of this page as the *technical deep‑dive* that answers: **“How does it actually work - and how can I bend it to my case?”**
 
 ---
 
@@ -19,7 +19,7 @@ The README page is the *"elevator pitch"*, and you can think of this page as the
 
 ## Project Vision
 
-> **Mission:** Prove that *open‑source* tooling is enough to build UI tests that **repair themselves** when the DOM evolves—eliminating the brittle reputation of E2E automation.
+> **Mission:** Prove that *open-source* tooling is enough to build UI tests that **repair themselves** when the DOM evolves-eliminating the brittle reputation of E2E automation.
 
 * **Audience:** QA engineers, SDETs, and hiring managers evaluating “AI QA” skills.
 * **Non‑Goals:** Replace good test design, cover pixel‑perfect visual diffs, or lock users into proprietary SaaS.
@@ -55,11 +55,11 @@ Key principles:
 ```
 
 
-- Locator Cache – persisted JSON (locator_cache.json) remembers each fix so the scan runs only once per failed selector per CI run.
+- Locator Cache - persisted JSON (locator_cache.json) remembers each fix so the scan runs only once per failed selector per CI run.
 
-- Selector Registry – auto‑generated map of every form control (input, select, textarea, button, a) across all Flask routes, classified into coarse types.
+- Selector Registry - auto‑generated map of every form control (input, select, textarea, button, a) across all Flask routes, classified into coarse types.
 
-- Rich Console – one‑line log emitted the first time a selector heals:
+- Rich Console - one‑line log emitted the first time a selector heals:
 ✅ Healed '#amount' → '#amoumt' (83 %)
 
 ------------
