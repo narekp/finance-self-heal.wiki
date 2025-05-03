@@ -1,4 +1,4 @@
-# 🧠 AI‑Assisted, Self‑Healing UI Tests – Knowledge Base
+# AI‑Assisted, Self‑Healing UI Tests – Knowledge Base
 
 This page is the long‑form companion to this project/repo.  
 The README page is the *"elevator pitch"*, and you can think of this page as the *technical deep‑dive* that answers: **“How does it actually work - and how can I bend it to my case?”**
