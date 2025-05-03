@@ -182,7 +182,8 @@ Run against staging URL | pytest --base-url=https://staging.example.com | Playwr
 💡 Import `_extract_attr`, `registry_class`, etc. with `from tests.smart_locator import …`.<br>
 💡 Use pytest parametrisation: `(orig, cand, expected_score)`.
 
-<br>
-<br>
-*_Thanks for checking out what AI‑powered QA can look like without proprietary black boxes!_* <br>[narekp](https://www.linkedin.com/in/narek-petrosyan/)
+
+
+*Thanks for checking out what AI‑powered QA can look like without proprietary black boxes!* 
+<br>🔗 [narekp](https://www.linkedin.com/in/narek-petrosyan/)
 --------------
