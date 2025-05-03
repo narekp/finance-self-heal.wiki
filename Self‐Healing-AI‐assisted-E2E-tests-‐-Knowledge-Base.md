@@ -171,17 +171,16 @@ Run against staging URL | pytest --base-url=https://staging.example.com | Playwr
 
 ## ❓ Frequently Asked Questions
 
-❓ Why does the first test log all heals and the rest none?
-Because the cache is written per‑run. Once a selector maps, every subsequent call hits the cache path → no re‑scan, no duplicate logs.
-This is by design to keep the console noise‑free.
+❓ Why does the first test log all heals and the rest none?<br>
+Because the cache is written per‑run. Once a selector maps, every subsequent call hits the cache path → no re‑scan, no duplicate logs.<br> This is by design to keep the console noise‑free.
 
-❓ My CI run stalls on <code>python app/app.py
-Ensure the Flask app prints “Running on `http://127.0.0.1:5000/` before the next step.
-If it binds a different port, change `scripts/catalog_selectors.py` and the Playwright base‑URL.
+❓ My CI run stalls on `python app/app.py`<br>
+Ensure the Flask app prints "Running on `http://127.0.0.1:5000/`" before the next step.<br>
+If it binds a different port, change `scripts/catalog_selectors.py` and the Playwright base URL.
 
-❓ How do I add unit tests for the fuzzy scorer?
-Import `_extract_attr`, `registry_class`, etc. with `from tests.smart_locator import …`.
+❓ How do I add unit tests for the fuzzy scorer?<br>
+Import `_extract_attr`, `registry_class`, etc. with `from tests.smart_locator import …`.<br>
 Use pytest parametrisation: `(orig, cand, expected_score)`.
 
-*_Thanks for checking out what AI‑powered QA can look like without proprietary black boxes!_* [narekp](https://www.linkedin.com/in/narek-petrosyan/)
+*_Thanks for checking out what AI‑powered QA can look like without proprietary black boxes!_* <br>[narekp](https://www.linkedin.com/in/narek-petrosyan/)
 --------------
