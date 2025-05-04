@@ -150,13 +150,14 @@ python app/app.py &  # Runs at http://127.0.0.1:5000
 
 # 4. Run Tests with Self-Healing
 pytest -v
+
+# note that you better have the app run in a different Terminal and have the pytest run in a different one
 ```
 Need a clean slate?
 ```bash
 # resetting state
 rm locator_cache.json selector_registry.json finance_tracker.db
 python scripts/seed_user.py
-# note that you better have the app run in a different Terminal and have the pytest run in a different one
 ```
 --------------
 ## Extending / Customising
