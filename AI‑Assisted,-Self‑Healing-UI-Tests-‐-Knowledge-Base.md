@@ -156,6 +156,7 @@ Need a clean slate?
 # resetting state
 rm locator_cache.json selector_registry.json finance_tracker.db
 python scripts/seed_user.py
+# note that you better have the app run in a different Terminal and have the pytest run in a different one
 ```
 --------------
 ## Extending / Customising
