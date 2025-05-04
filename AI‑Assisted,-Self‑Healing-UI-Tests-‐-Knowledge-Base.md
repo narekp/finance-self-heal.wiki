@@ -163,10 +163,8 @@ python scripts/seed_user.py
 I want to… | Where to look | Tip
 -- | -- | --
 Heal on CSS class renames | smart_locator._extract_attr | Add "class" branch & adjust scanner
-Support React Testing Library data-cy | Phase 2 block | Switch attr to data-cy
-Change boost weight | registry_class() helper | tweak BASE_BOOST const
 Log heals to a dashboard | Story B | Use SQLite or plain CSV, then build mini Flask view
-Run against staging URL | pytest --base-url=https://staging.example.com | Playwright base‑url plugin
+Run against staging URL ?? | pytest --base-url=https://staging.example.com | Playwright base‑url plugin
 ---------------
 
 ## ❓ Frequently Asked Questions
